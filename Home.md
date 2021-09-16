@@ -10,7 +10,7 @@ Start Date: 9/14/2021
 
 | Members | Roles |
 | ----------- | ----------- |
-| John Eagan  | Roles |
+| John Eagan  | Team Lead, Back-end |
 | Mitchell Maltezo  | Roles |
 | Anthony Marin  | Roles |
 | Travis Quigg  | Roles |
