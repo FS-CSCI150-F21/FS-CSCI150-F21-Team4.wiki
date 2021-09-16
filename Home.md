@@ -1,10 +1,10 @@
 # FS-CSCI150-F21-Team4
 
-### Project Name: Word of Mouth 
+Project Name: Word of Mouth 
 
-### Project Leader: John Eagan 
+Project Leader: John Eagan 
 
-### Start Date: 9/14/2021
+Start Date: 9/14/2021
 
 ## Group Members: 
 
