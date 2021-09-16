@@ -14,7 +14,7 @@ Start Date: 9/14/2021
 | Mitchell Maltezo  | Full Stack |
 | Anthony Marin  | Front-end |
 | Travis Quigg  | Back-end |
-| Jacob Sales  | Front-end, Editor |
+| Jacob Sales  | Back-end, Editor |
 | Mary Valencia  | Front-end |
 
 1. Abstract
