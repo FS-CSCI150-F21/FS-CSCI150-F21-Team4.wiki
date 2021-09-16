@@ -10,12 +10,12 @@ Start Date: 9/14/2021
 
 | Members | Roles |
 | ----------- | ----------- |
-| John Eagan  | Team Lead, Back-end |
-| Mitchell Maltezo  | Roles |
-| Anthony Marin  | Roles |
-| Travis Quigg  | Roles |
-| Jacob Sales  | Roles |
-| Mary Valencia  | Roles |
+| John Eagan  | Team Lead, Full Stack |
+| Mitchell Maltezo  | Full Stack |
+| Anthony Marin  | Front-end |
+| Travis Quigg  | Back-end |
+| Jacob Sales  | Front-end, Editor |
+| Mary Valencia  | Front-end |
 
 1. Abstract
 2. Introduction
