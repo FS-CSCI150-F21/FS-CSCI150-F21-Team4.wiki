@@ -46,9 +46,9 @@ edit
 ### 2.4 Constraints
 edit
 ## 3. Project Features/Requirements
-### 3.2 UI Requirements
+### 3.1 UI Requirements
 edit
-### 3.3 Functional Requirements
+### 3.2 Functional Requirements
 edit
 
 
