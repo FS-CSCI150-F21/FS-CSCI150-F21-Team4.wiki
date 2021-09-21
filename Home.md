@@ -40,8 +40,11 @@ edit
 ### 2.1 Product perspective
 A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services, rates, and whatever else. there will also be a "reviews" section where a machine learning model interprets the reviews and breaks them down into good, neutral, and bad.
 ### 2.2 Product functions
+edit
 ### 2.3 User characteristics
+edit
 ### 2.4 Constraints
+edit
 ## 3. Project Features/Requirements
 ### 3.2 UI Requirements
 edit
