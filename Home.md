@@ -48,7 +48,46 @@ edit
 edit
 ## 3. Project Features/Requirements
 ### 3.1 UI Requirements
-edit
+UI Requirements
+The general UI requirements will contain a home/landing page, login, user profile, profile editing, results page, and finally a navigation bar. Future changes and additions will be added on and updated as we go.
+Future possibilities: Customer login, Direct messaging between users
+
+UI 1: Landing page
+
+* Description: Initial home page that will contain the general information that will be used by the customer and the worker. It will house login, logout, and register options in the top right corner of the site
+*Rationale: The initial page contains a search option for customers looking for workers, a login/register button for workers, functional navigation, and leads to the result page after a search. It also could also contain ads and a logo for stylizing. 
+*Dependency: In terms of style, none. In terms of functionality,  it will require UI 2 - 6
+
+UI 2: Worker Login/Register
+
+* Description: Assuming the user is on the landing page, the worker can click on the login icon provided on an area of the landing page to either log in or register an account. Account registration is for labor workers to create a profile for customers to look up and/or review.
+* Rationale: Developed for the worker to be able to promote their craft and social media connections 
+* Dependency: UI 1
+
+UI 3: User Profile
+
+* Description: A worker profile that the customer will be able to access as a results page after a search. It is the page that the worker can freely access and edit their profile. The profile includes photos, social media, description, location, etc.
+* Rationale: Serves as an advertisement for the worker to promote themselves. It is shown on the results page or after specific search results.
+* Dependency: UI 1 - 2
+
+UI 4: Profile editing
+
+* Description: Allows the user to edit their work page; I.E. how they upload photos, contact, experience, etc.
+* Rationale: For the user to be able to update their profile and to make their page more appealing.
+* Dependency: UI 1 - 3
+
+UI 5: Results Page
+
+* Description: The page that is linked from the Landing after a descriptive search by a customer. Contains a list of size N worker profiles with their reviews and related work tags for the customer to review.
+* Rationale: Will be a result of the search bar on landing, allowing the user to filter their options. A search/advanced search bar to continue another search for profile and location based listing.
+* Dependency: UI 1 - 4
+
+UI 6: Nav bar
+
+* Description: A top navigation bar below the logo but above the search bar for users to easily navigate.
+* Rationale: Links to every page needed. Results page won’t be on here. Logging in unlocks profile navigation. Can add extras later down the line.
+* Dependency: UI 1, UI 3
+
 ### 3.2 Functional Requirements
 edit
 
