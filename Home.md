@@ -33,9 +33,9 @@ edit
 ### 1.2 Scope
 edit
 ### 1.3 Definitions, acronyms, and abbreviations
-edit
+N/A
 ### 1.4 References
-edit
+N/A
 ## 2. Project Description
 ### 2.1 Product perspective
 A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services, rates, and whatever else. there will also be a "reviews" section where a machine learning model interprets the reviews and breaks them down into good, neutral, and bad.
