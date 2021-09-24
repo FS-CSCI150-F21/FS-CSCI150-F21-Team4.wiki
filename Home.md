@@ -89,6 +89,34 @@ UI 6: Nav bar
 * Dependency: UI 1, UI 3
 
 ### 3.2 Functional Requirements
-edit
+
+ID: FR1
+
+Search/Filter
+* Description: The user will be able to search and filter different profiles using a search bar and filtering options. The results will be collected using a query through the database for potential laborers.
+* Rationale: Users need to have a method for searching for laborers based on their profile information. This provides the customer the ability to find the type of laborer they need.
+* Dependencies: FR2
+
+ID: FR2
+
+Database
+* Description: The website will be able to read/write data to a database, which will store information about users including their login information and profile data.
+* Rationale: The data about users and their profiles needs to be stored somewhere and be accessible for display on the website.
+* Dependencies: None
+
+ID: FR3
+
+Writing Reviews
+* Description: The users will be able to write their own reviews on a laborer’s profile.
+* Rationale: Users should be able to add reviews on the website according to their experience with a laborer’s work.
+* Dependencies: FR2
+
+ID: FR4
+
+NLP Analysis of Reviews
+* Description: A Natural Language Processing model will be able to analyze the collection of reviews associated with a specific laborer and determine the sentiment of each review as good, bad, or neutral.
+* Rationale: Users need to be able to get a rough idea of how good or bad a laborer is. By analyzing past reviews, the NLP model can provide an estimation of how other people rated a laborer’s performance to the user.
+* Dependencies: FR2, FR3
+
 
 
