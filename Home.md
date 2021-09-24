@@ -29,9 +29,15 @@ Start Date: 9/14/2021
 
 ## 1. Introduction
 ### 1.1 Purpose
-edit
+
+Word of Mouth is a web based service made to easily connect labor workers with potential customers. We have provided a wiki here to describe what this service will do and what features will be included. The following provides a more detailed overview of the objectives and priorities of the project.
+
 ### 1.2 Scope
-edit
+
+Labor workers will now have a dedicated platform to store their information and connect to customers online. They may stylize their own profiles and include many important aspects to be considered when negotiating prices with customers. After creating a profile, they will be registered in a search database for customers to look up. 
+
+This service can also be used by those who are looking for services such as gardening, fencework, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses.
+
 ### 1.3 Definitions, acronyms, and abbreviations
 N/A
 ### 1.4 References
