@@ -55,8 +55,8 @@ Future possibilities: Customer login, Direct messaging between users
 UI 1: Landing page
 
 * Description: Initial home page that will contain the general information that will be used by the customer and the worker. It will house login, logout, and register options in the top right corner of the site
-*Rationale: The initial page contains a search option for customers looking for workers, a login/register button for workers, functional navigation, and leads to the result page after a search. It also could also contain ads and a logo for stylizing. 
-*Dependency: In terms of style, none. In terms of functionality,  it will require UI 2 - 6
+* Rationale: The initial page contains a search option for customers looking for workers, a login/register button for workers, functional navigation, and leads to the result page after a search. It also could also contain ads and a logo for stylizing. 
+* Dependency: In terms of style, none. In terms of functionality,  it will require UI 2 - 6
 
 UI 2: Worker Login/Register
 
