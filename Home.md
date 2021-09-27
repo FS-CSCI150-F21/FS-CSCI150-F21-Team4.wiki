@@ -47,11 +47,30 @@ N/A
 A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services, rates, and whatever else. there will also be a "reviews" section where a machine learning model interprets the reviews and breaks them down into good, neutral, and bad.
 
 ### 2.2 Product functions
+
 Database Integration - We will be using MySql Workbench to harbor csv files to do SQL commands. We will be utilizing a api, either MangoDB or XAMP, to handle read and writes to data to continually update it. Data will be pooled using a web scraping library like Beautiful Soup in Python.
 ### 2.3 User characteristics
-edit
+The users of Word of Mouth will consist of two types: independent contractors/laborers and those looking for workers to complete a job. Both types of users will benefit from having basic knowledge of how to navigate websites. 
+
+Independent contractors/laborers will have the ability to post their past work and contact information onto their user profile. The ability to fill out internet forms and upload photos will be required in order to register and to add projects to their profile. 
+
+Users looking to hire can use Word of Mouth to search for laborers who specialize in certain types of projects such as: painting, gardening, carpentry, etc. Using the search tool, these users can specify what type of worker they are looking for and in what area. 
+
+Both users will have the ability to leave reviews on profiles to help other reviewers determine whether or not they should engage in business with contractors or contractees. 
+
+Potential employers may also use the site without an account, but they will not be able to review other users’ services. 
+
 ### 2.4 Constraints
-edit
+
+Design Constraints
+
+1. Ability to implement adequate data security measures 
+2. Creation of user to user messaging system
+3. Lack of time to implement QoL features (ie. display settings). 
+
+Resource Constraints
+1. Lack of budget to use paid cloud services (ie. MongoDB)
+
 ## 3. Project Features/Requirements
 ### 3.1 UI Requirements
 UI Requirements
