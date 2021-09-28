@@ -36,7 +36,7 @@ Word of Mouth is a web based service made to easily connect labor workers with p
 
 Labor workers will now have a dedicated platform to store their information and connect to customers online. They may stylize their own profiles and include many important aspects to be considered when negotiating prices with customers. After creating a profile, they will be registered in a search database for customers to look up. 
 
-This service can also be used by those who are looking for services such as gardening, fencework, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses.
+This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses.
 
 ### 1.3 Definitions, acronyms, and abbreviations
 N/A
@@ -65,8 +65,7 @@ Potential employers may also use the site without an account, but they will not 
 Design Constraints
 
 1. Ability to implement adequate data security measures 
-2. Creation of user to user messaging system
-3. Lack of time to implement QoL features (ie. display settings). 
+2. Lack of time to implement QoL features (ie. display settings). 
 
 Resource Constraints
 1. Lack of budget to use paid cloud services (ie. MongoDB)
