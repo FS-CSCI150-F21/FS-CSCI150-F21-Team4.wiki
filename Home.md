@@ -43,7 +43,7 @@ N/A
 ### 1.4 References
 N/A
 ## 2. Project Description
-### 2.1 Product perspective
+### 2.1 Product summary
 A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services and rates. There will also be a "reviews" section where a machine learning model interprets reviews without defined ratings and breaks them down into good, neutral, and bad.
 
 ### 2.2 Product functions
@@ -84,7 +84,7 @@ UI 1: Landing page
 
 UI 2: Worker Login/Register
 
-* Description: Assuming the user is on the landing page, the worker can click on the login icon provided on an area of the landing page to either log in or register an account. Account registration is for labor workers to create a profile for customers to look up and/or review.
+* Description: Assuming the user is on the landing page, the worker can click on the login icon provided on an area of the landing page to either log in or register an account. Account registration is for labor workers to create a profile for customers to look up and/or review. The worker can also link their social media accounts to their registered account.
 * Rationale: Developed for the worker to be able to promote their craft and social media connections 
 * Dependency: UI 1
 
@@ -109,7 +109,7 @@ UI 5: Results Page
 UI 6: Nav bar
 
 * Description: A top navigation bar below the logo but above the search bar for users to easily navigate.
-* Rationale: Links to every page needed. Results page won’t be on here. Logging in unlocks profile navigation. Can add extras later down the line.
+* Rationale: Links to every page needed. Results page from search functionality will not be located here. Logging in unlocks profile navigation. Can add extras later down the line.
 * Dependency: UI 1, UI 3
 
 ### 3.2 Functional Requirements
