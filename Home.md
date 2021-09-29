@@ -36,7 +36,7 @@ Word of Mouth is a web based service made to easily connect labor workers with p
 
 Labor workers will now have a dedicated platform to store their information and connect to customers online. They may stylize their own profiles and include many important aspects to be considered when negotiating prices with customers. After creating a profile, they will be registered in a search database for customers to look up. 
 
-This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses.
+This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses who often struggle to become known.
 
 ### 1.3 Definitions, acronyms, and abbreviations
 N/A
@@ -50,6 +50,14 @@ A website where people/users looking for a laborer of some kind (landscaper, pai
 
 Database Integration - The database software used to store the website's data will be MongoDB through a cloud service, such as AWS. The database will handle reads to display user information and writes to update user information. The initial data used to fill this database will be pooled using a web scraping library, such as Python's Beautiful Soup.
 
+Login and Register - A user will be able to register an account with the website by providing a username/email and a password. They should then be able to login to the website and access their personal account.
+
+Profile Pages - Each user that is a laborer will have a personal profile page associated with their account. The user will be able to add the information about their area of work, expertise, and anything else they want potential employers to see about themselves.
+
+Searching for Laborers - Users that are looking for a laborer will have access to a search bar and filter tags that enable them to look through different laborer profiles based off those filters. The users will then be shown a list of results as a set of profiles that match their filters.
+
+Analyzing Reviews - Users will be able to see reviews on individual profiles as well as the results of an NLP analysis of the reviews. This means the user will see how many and which reviews were categorized as good, bad, or neutral sentiments towards a specific laborer or their work.
+
 ### 2.3 User characteristics
 The users of Word of Mouth will consist of two types: independent contractors/laborers and those looking for workers to complete a job. Both types of users will benefit from having basic knowledge of how to navigate webpages.
 
@@ -59,13 +67,13 @@ Users looking to hire can use Word of Mouth to search for laborers who specializ
 
 Both types of users (laborers and those looking for laborers) will have the ability to leave reviews on profiles to help other users determine whether or not they should engage in business with contractors or contractees.
 
-Potential employers may also use the site without an account, but they will not be able to review other users’ services. 
+Potential employers looking for a contractor/laborer may also use the site without an account, but they will not be able to review other user's services. 
 
 ### 2.4 Constraints
 
 Design Constraints
 
-1. Ability to implement adequate data security measures 
+1. Ability to implement adequate data security measures, such as encrypted password storage using hashing techniques.
 2. Lack of time to implement QoL features (ie. display settings). 
 
 Resource Constraints
