@@ -48,15 +48,16 @@ A website where people/users looking for a laborer of some kind (landscaper, pai
 
 ### 2.2 Product functions
 
-Database Integration - We will be using MySql Workbench to harbor csv files to do SQL commands. We will be utilizing a api, either MangoDB or XAMP, to handle read and writes to data to continually update it. Data will be pooled using a web scraping library like Beautiful Soup in Python.
+Database Integration - The database software used to store the website's data will be MongoDB through a cloud service, such as AWS. The database will handle reads to display user information and writes to update user information. The initial data used to fill this database will be pooled using a web scraping library, such as Python's Beautiful Soup.
+
 ### 2.3 User characteristics
-The users of Word of Mouth will consist of two types: independent contractors/laborers and those looking for workers to complete a job. Both types of users will benefit from having basic knowledge of how to navigate websites. 
+The users of Word of Mouth will consist of two types: independent contractors/laborers and those looking for workers to complete a job. Both types of users will benefit from having basic knowledge of how to navigate webpages.
 
 Independent contractors/laborers will have the ability to post their past work and contact information onto their user profile. The ability to fill out internet forms and upload photos will be required in order to register and to add projects to their profile. 
 
 Users looking to hire can use Word of Mouth to search for laborers who specialize in certain types of projects such as: painting, gardening, carpentry, etc. Using the search tool, these users can specify what type of worker they are looking for and in what area. 
 
-Both users will have the ability to leave reviews on profiles to help other reviewers determine whether or not they should engage in business with contractors or contractees. 
+Both types of users (laborers and those looking for laborers) will have the ability to leave reviews on profiles to help other users determine whether or not they should engage in business with contractors or contractees.
 
 Potential employers may also use the site without an account, but they will not be able to review other users’ services. 
 
@@ -118,7 +119,7 @@ ID: FR1
 
 Search/Filter
 * Description: The user will be able to search and filter different profiles using a search bar and filtering options. The results will be collected using a query through the database for potential laborers.
-* Rationale: Users need to have a method for searching for laborers based on their profile information. This provides the customer the ability to find the type of laborer they need.
+* Rationale: Users need to have a method for searching for laborers based on their profile information, such as type of work, service rate, experience, etc. This provides the customer the ability to find the type of laborer they need.
 * Dependencies: FR2
 
 ID: FR2
