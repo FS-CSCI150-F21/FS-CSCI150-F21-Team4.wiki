@@ -58,6 +58,14 @@ Searching for Laborers - Users that are looking for a laborer will have access t
 
 Analyzing Reviews - Users will be able to see reviews on individual profiles as well as the results of an NLP analysis of the reviews. This means the user will see how many and which reviews were categorized as good, bad, or neutral sentiments towards a specific laborer or their work.
 
+2.2.1 Client
+
+The client in our project is the website we created. The website will be able to let users search through many different labor worker’s profiles that will pop up after they input their search information(location, type of labor). It will also allow workers to make profiles. The information in these profiles will be stored in a database. The website will be an organized platform to let the users and workers find exactly what they need.
+
+2.2.2 Server
+
+The server will connect the client and the database. It will take the users input for which kind of labor they are interested in and send it to the web server to search through all of the workers profiles. The server sees which ones match the keywords the user is looking for. It will also take the worker’s profile information and store it into a database.
+
 ### 2.3 User characteristics
 The users of Word of Mouth will consist of two types: independent contractors/laborers and those looking for workers to complete a job. Both types of users will benefit from having basic knowledge of how to navigate webpages.
 
