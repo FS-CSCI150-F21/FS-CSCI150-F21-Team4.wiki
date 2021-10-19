@@ -161,3 +161,6 @@ NLP Analysis of Reviews
 
 ### 3.3 Non-functional Requirements
 
+NFR: Security
+
+NFR: Ease of Use
