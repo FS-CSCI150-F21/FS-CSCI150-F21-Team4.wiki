@@ -170,3 +170,6 @@ NFR: Security
 NFR: Ease of Use
 
 * Search Performance: Needs to make sure that search results come quick enough as to not feel slow to the user. This average will be defined as 2 seconds.
+
+## Diagrams
+![Our Use Case Diagram](https://cdn.discordapp.com/attachments/885657800351567882/910317089208823879/classDiagramV2.png)
