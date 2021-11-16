@@ -164,9 +164,9 @@ NLP Analysis of Reviews
 NFR: Security
 
 * Authentication: Use emails to authenticate each user. Random secret key will be used to encrypt user data.
-* Authorization: Uses twitter API login to ensure that the user is authorized. Will also confirm that tokens are authentic to the user. These tokens will be used to then confirm username for Twitter scrape.
+* Authorization: Uses twitter API login to ensure that the user is authorized. Will also confirm that tokens are authentic to each user. These tokens will be used to then confirm their username for the web scrape script.
 * Availability: Website will need to be at least available 95% of the time.
 
 NFR: Ease of Use
 
-* Search Performance: Needs to make sure that search results come quick enough to not feel slow to the user. This average will be defined as 2 seconds.
+* Search Performance: Needs to make sure that search results come quick enough as to not feel slow to the user. This average will be defined as 2 seconds.
