@@ -169,4 +169,4 @@ NFR: Security
 
 NFR: Ease of Use
 
-*Performance: Needs to make sure that search results come quick enough to not feel slow to the user. This average will be defined as 2 seconds.
+* Search Performance: Needs to make sure that search results come quick enough to not feel slow to the user. This average will be defined as 2 seconds.
