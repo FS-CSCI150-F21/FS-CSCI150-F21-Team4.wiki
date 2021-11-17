@@ -38,15 +38,15 @@ Labor workers will now have a dedicated platform to store their information and 
 
 This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses who often struggle to become known.
 
-### 1.3 Definitions, acronyms, and abbreviations
+### 1.3 Definitions, Acronyms, and Abbreviations
 N/A
 ### 1.4 References
 N/A
 ## 2. Project Description
-### 2.1 Product summary
+### 2.1 Product Summary
 A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services and rates. There will also be a "reviews" section where a machine learning model interprets reviews without defined ratings and breaks them down into good, neutral, and bad.
 
-### 2.2 Product functions
+### 2.2 Product Functions
 
 Database Integration - The database software used to store the website's data will be MongoDB through a cloud service, such as AWS. The database will handle reads to display user information and writes to update user information. The initial data used to fill this database will be pooled using a web scraping library, such as Python's Beautiful Soup.
 
