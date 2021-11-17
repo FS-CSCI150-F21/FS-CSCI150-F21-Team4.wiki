@@ -38,9 +38,7 @@ Labor workers will now have a dedicated platform to store their information and 
 
 This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses who often struggle to become known.
 
-### 1.3 Definitions, Acronyms, and Abbreviations
-N/A
-### 1.4 References
+### 1.3 References
 1. “How to - Login Form.” How To Create a Login Form, https://www.w3schools.com/howto/howto_css_login_form.asp. 
 ## 2. Project Description
 ### 2.1 Product Summary
