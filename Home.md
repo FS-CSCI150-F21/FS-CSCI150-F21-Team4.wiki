@@ -41,7 +41,7 @@ This service can also be used by those who are looking for services such as gard
 ### 1.3 Definitions, Acronyms, and Abbreviations
 N/A
 ### 1.4 References
-N/A
+1. “How to - Login Form.” How To Create a Login Form, https://www.w3schools.com/howto/howto_css_login_form.asp. 
 ## 2. Project Description
 ### 2.1 Product Summary
 A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services and rates. There will also be a "reviews" section where a machine learning model interprets reviews without defined ratings and breaks them down into good, neutral, and bad.
