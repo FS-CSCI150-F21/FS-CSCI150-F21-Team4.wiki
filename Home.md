@@ -172,4 +172,14 @@ NFR: Ease of Use
 * Search Performance: Needs to make sure that search results come quick enough as to not feel slow to the user. This average will be defined as 2 seconds.
 
 ## Diagrams
-![Our Use Case Diagram](https://cdn.discordapp.com/attachments/885657800351567882/910317089208823879/classDiagramV2.png)
+### Our Use Case Diagrams
+![Our Use Case Diagrams](https://cdn.discordapp.com/attachments/885657800351567882/910317089208823879/classDiagramV2.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910317095579955200/classDiagramV1.png)
+### Our Wireframes
+![](https://cdn.discordapp.com/attachments/885657800351567882/910318348108189746/unknown.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910318617860665344/unknown.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910318709506187315/unknown.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910318836425838622/unknown.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910318926267834438/unknown.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910319177510838342/unknown.png)
+![](https://cdn.discordapp.com/attachments/885657800351567882/910319254245621820/unknown.png)
