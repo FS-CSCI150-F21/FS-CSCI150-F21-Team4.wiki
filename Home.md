@@ -34,15 +34,15 @@ Word of Mouth is a web based service made to easily connect labor workers with p
 
 ### 1.2 Scope
 
-Labor workers will now have a dedicated platform to store their information and connect to customers online. They may stylize their own profiles and include many important aspects to be considered when negotiating prices with customers. After creating a profile, they will be registered in a search database for customers to look up. 
+Labor workers will now have a dedicated platform to store their information and connect to customers online. They will be able to stylize their own profiles and include many important aspects to be considered when negotiating prices with customers. After creating a profile, they will be registered in a search database for customers to look up. 
 
-This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service should improve the chances of success for small, local businesses who often struggle to become known.
+This service can also be used by those who are looking for services such as gardening, fence work, pool service, and many other services provided in their area. All the customer will have to do is use the provided search function to look for labor workers registered in their area. As a result of connecting laborers and customers, this service will improve the chances of success for small, local businesses who often struggle to become known.
 
 ### 1.3 References
 1. “How to - Login Form.” How To Create a Login Form, https://www.w3schools.com/howto/howto_css_login_form.asp. 
 ## 2. Project Description
 ### 2.1 Product Summary
-A website where people/users looking for a laborer of some kind (landscaper, painter, etc) can browse different laborer profiles and examine their services and rates. There will also be a "reviews" section where a machine learning model interprets reviews without defined ratings and breaks them down into good, neutral, and bad.
+Word of Mouth is a website where people/users looking for a laborer (landscaper, painter, etc) can browse different laborer profiles and examine their services and rates. There will also be a "reviews" section where a machine learning model interprets reviews without defined ratings and breaks them down into good or bad.
 
 ### 2.2 Product Functions
 
@@ -52,9 +52,9 @@ Login and Register - A user will be able to register an account with the website
 
 Profile Pages - Each user that is a laborer will have a personal profile page associated with their account. The user will be able to add the information about their area of work, expertise, and anything else they want potential employers to see about themselves.
 
-Searching for Laborers - Users that are looking for a laborer will have access to a search bar and filter tags that enable them to look through different laborer profiles based off those filters. The users will then be shown a list of results as a set of profiles that match their filters.
+Searching for Laborers - Users that are looking for a laborer will have access to a search bar and filter tags that enable them to look through different laborer profiles based off chosen filters. The users will then be shown a list of results as a set of profiles that match their filters.
 
-Analyzing Reviews - Users will be able to see reviews on individual profiles as well as the results of an NLP analysis of the reviews. This means the user will see how many and which reviews were categorized as good, bad, or neutral sentiments towards a specific laborer or their work.
+Analyzing Reviews - Users will be able to see reviews on individual profiles as well as the results of an NLP analysis of the reviews. This means the user will see how many and which reviews were categorized as good or bad sentiments towards a specific laborer or their work.
 
 2.2.1 Client
 
@@ -84,6 +84,7 @@ Design Constraints
 
 Resource Constraints
 1. Lack of budget to use paid cloud services (ie. MongoDB)
+2. Lack of time due to the small timeframe given to create a fully fleshed out website with unique features.
 
 ## 3. Project Features/Requirements
 ### 3.1 UI Requirements
@@ -95,12 +96,12 @@ UI 1: Landing page
 
 * Description: Initial home page that will contain the general information that will be used by the customer and the worker. It will house login, logout, and register options in the top right corner of the site
 * Rationale: The initial page contains a search option for customers looking for workers, a login/register button for workers, functional navigation, and leads to the result page after a search. It also could also contain ads and a logo for stylizing. 
-* Dependency: In terms of style, none. In terms of functionality,  it will require UI 2 - 6
+* Dependency: In terms of style, none. In terms of functionality,  it will require UI 2 - 6.
 
 UI 2: Worker Login/Register
 
 * Description: Assuming the user is on the landing page, the worker can click on the login icon provided on an area of the landing page to either log in or register an account. Account registration is for labor workers to create a profile for customers to look up and/or review. The worker can also link their social media accounts to their registered account.
-* Rationale: Developed for the worker to be able to promote their craft and social media connections 
+* Rationale: Developed for the worker to be able to promote their craft and social media connections.
 * Dependency: UI 1
 
 UI 3: User Profile
