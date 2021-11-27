@@ -182,3 +182,5 @@ NFR: Ease of Use
 ![](https://cdn.discordapp.com/attachments/885657800351567882/910318926267834438/unknown.png)
 ![](https://cdn.discordapp.com/attachments/885657800351567882/910319177510838342/unknown.png)
 ![](https://cdn.discordapp.com/attachments/885657800351567882/910319254245621820/unknown.png)
+### ER Diagram
+![](https://cdn.discordapp.com/attachments/885657800351567882/914014720388919306/WebProjDatabase.png)
