@@ -122,7 +122,7 @@ UI 5: Results Page
 * Rationale: Will be a result of the search bar on landing, allowing the user to filter their options. A search/advanced search bar to continue another search for profile and location based listing.
 * Dependency: UI 1 - 4
 
-UI 6: Nav bar
+UI 6: Navigation bar
 
 * Description: A top navigation bar below the logo but above the search bar for users to easily navigate.
 * Rationale: Links to every page needed. Results page from search functionality will not be located here. Logging in unlocks profile navigation. Can add extras later down the line.
@@ -157,6 +157,20 @@ NLP Analysis of Reviews
 * Description: A Natural Language Processing model will be able to analyze the collection of reviews associated with a specific laborer and determine the sentiment of each review as good, bad, or neutral.
 * Rationale: Users need to be able to get a rough idea of how good or bad a laborer is. By analyzing past reviews, the NLP model can provide an estimation of how other people rated a laborer’s performance to the user.
 * Dependencies: FR2, FR3
+
+ID: FR5
+
+Account Registration
+* Description: The users will be able to register an account on the website using a registration form. The users will be able to provide a username, email, password, phone number, and labor keywords when registering their account.
+* Rationale: Users need to be able to create and register an account on the website so other users can distinguish them through their account names and profile information.
+* Dependencies: UI2, FR2
+
+ID: FR6
+
+Profile Edit
+* Description: The users will be able to edit the information displayed on their profile, which includes their username, location, labors, user bio, phone information, and profile picture.
+* Rationale: Users need to be able to edit their profile pages to reflect their work experience, describe their expertise and types of labor, and to allow other users to see this information.
+* Dependencies: UI4, FR2
 
 ### 3.3 Non-functional Requirements
 
